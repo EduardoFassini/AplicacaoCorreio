@@ -14,5 +14,4 @@ class EmTransito: PacoteState {
         return "Pacote está em trânsito."
     }
 
-
 }
